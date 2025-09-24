@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fièmrement Béninois | A propos</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css" />
+    <!-- AOS (Animate On Scroll) CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styleapropos.css" />
+    
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+      <nav class="navbar navbar-expand-lg w-100 shadow bg-body px-5">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="acceuil.html">
+            <img src="../images/logo1.png" alt="logo" width="120" height="96" />
+          </a>
+
+          <div
+            class="offcanvas offcanvas-end"
+            tabindex="-1"
+            id="offcanvasNavbar"
+            aria-labelledby="offcanvasNavbarLabel"
+          >
+            <div class="offcanvas-header">
+              <img
+                src="../images/logo1.png"
+                alt="logo"
+                width="120"
+                height="96"
+              />
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="offcanvas-body">
+              <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+                <li class="nav-item">
+                  <a
+                    class="nav-link fs-5"
+                    aria-current="page"
+                    href="acceuil.html"
+                    >Acceuil</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link fs-5" href="apropos.html">A propos</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link fs-5" href="actualite.html">Actualités</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link fs-5" href="benindiapo.html">Bénin Dispora</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link fs-5" href="contact.html">Contacts</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <a class="login-button me-4 button-inscrir " href="inscription.html"
+            >S'inscrire</a
+          >
+          <a class="button-connexion" href="connexion.html">Se connecter</a>
+
+          <button
+            class="btn btn-outline-success d-flex align-items-center gap-1 ms-2"
+            id="lang-toggle"
+          >
+            <img src="https://flagcdn.com/fr.svg" alt="Français" width="20" />
+            <span>Fr</span>
+          </button>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            style="border: none; box-shadow: none"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasNavbar"
+            aria-controls="offcanvasNavbar"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- barre secondaire -->
+
+    <section class="subnav w-100">
+      <button class="scroll-btn scroll-left d-flex d-lg-none">
+        <i class="bi bi-chevron-left"></i>
+      </button>
+
+      <div
+        id="scrolling-nav"
+        class="scrolling-nav d-flex flex-nowrap align-items-center px-4 py-2"
+      >
+        <a class="nav-link" href="#">Tous</a>
+        <a class="nav-link" href="#">Diaspora</a>
+        <a class="nav-link" href="#">Ressources</a>
+        <a class="nav-link" href="#">Entreprenariats</a>
+        <a class="nav-link" href="#">Innovation</a>
+        <a class="nav-link" href="#">Événements</a>
+        <a class="nav-link" href="#">Communications</a>
+        <a class="nav-link" href="#">Collaborations</a>
+        <a class="nav-link" href="#">Culture</a>
+
+        <div class="search-toggle ms-3">
+          <i class="bi bi-search search-icon"></i>
+          <input
+            type="text"
+            class="form-control search-input ms-2"
+            placeholder="Rechercher..."
+          />
+        </div>
+      </div>
+
+      <button class="scroll-btn scroll-right d-flex d-lg-none">
+        <i class="bi bi-chevron-right"></i>
+      </button>
+    </section>
+
+    
+    <!-- Hero -->
+    <!-- Session héro -->
+      <section class="container-fluid p-0">
+
+       <div class="aprohero">
+      <div 
+        class="row overflow-hidden w-100 p-0 m-0 h-100" 
+        style="" 
+        data-aos="fade-up" 
+        data-aos-duration="1000"
+      >
+
+        <!-- Colonne gauche verte -->
+        <div 
+          class="col-md-6 d-flex flex-column justify-content-center align-items-center text-white text-center p-4 hover-scale"
+        >
+          <h2 class="display-4 fw-bold m-0">À</h2>
+          <h3 class="h1 fw-bold m-0">Propos</h3>
+        </div>
+
+        <!-- Colonne droite blanche avec logo -->
+        <div 
+          class="col-md-6 d-flex justify-content-center align-items-center bg-white p-4 hover-scale bordgaucheroun"
+        >
+          <img 
+            src="../images/logo1.png" 
+            alt="Logo Fièrement Béninois" 
+            class="img-fluid" 
+            style="max-height: 120px;"
+          >
+        </div>
+
+      </div>
+    </div>
+
+      </section>
+
+
+    <!-- Historique et vision -->
+    <section class="historique-vision container-fluid p-5 ">
+   
+        <!-- Historique -->
+        <div class="row">
+
+            <div class="col-12 col-lg-6">
+
+                <div class="card w-100 h-100 p-5 carte shadow">
+                    <div class="card-body">
+                        <h5 class="card-title fs-1 text-center mb-4">L’Historique</h5>
+                        <p class="card-text lh-lg justified">Fièrement Béninoise est née en 2022 d'une vision partagée par un groupe de 
+                            jeunes béninois passionnés, issus tant du pays que de la diaspora. Face au constat que de 
+                            nombreuses initiatives positives au Bénin restaient dans l'ombre, ils ont décidé d'agir. 
+                            Ce qui a commencé comme une simple page sur les réseaux sociaux s'est rapidement transformé 
+                            en une communauté vibrante de plus de 25 000 abonnés, tous unis par la même mission : mettre 
+                            en lumière les succès et le potentiel extraordinaire du Bénin. Dans un pays en pleine effervescence 
+                            créative et entrepreneuriale, Fièrement Béninoise s'inscrit parfaitement dans la dynamique d'un "Bénin 
+                            qui a choisi de se révéler au monde".</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Vision -->
+            <div class="col-12 col-lg-6">
+
+                <div class="card w-100 h-100 p-5 mt-5 mt-lg-0 shadow">
+                    <div class="card-body">
+                        <h5 class="card-title fs-1 text-center mb-4">Notre Mission</h5>
+                        <p class="card-text lh-lg justified">La vision de Fièrement Béninois est de devenir
+                            la plateforme de référence au Bénin et pour la diaspora
+                            béninoise, en matière de valorisation des initiatives positives,
+                            de promotion culturelle et de mise en réseau des acteurs du changement. 
+                            À long terme, l’objectif est de bâtir un écosystème numérique collaboratif
+                            qui incarne l’identité, le savoir-faire et la créativité du Bénin, tout en 
+                            inspirant les générations actuelles et futures.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+     <!-- Notre équipe -->
+    <section class="container-fluid px-5 mt-5">
+
+        <h5 class="text-center fs-1 mb-4">Notre Équipe</h5>
+            <p class="text-center mb-5 text-center">
+                Derrière Fièrement Béninoise, une équipe de bénévoles dévoués <br> qui œuvrent au quotidien
+                pour mettre en lumière les initiatives positives du Bénin.
+            </p>
+
+        <div class="team-section ">
+            
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3">
+                <div class="team-card h-100">
+                    <div class="bloc-image mb-3">
+                        <img src="../images/equipe1.jpeg" class="team-img" alt="Félix Dossou">
+                    </div>
+                    <h5>Nadine Akplogan</h5>
+                    <p class="role green">Responsable Contenu & Rédaction</p>
+                    <p class="text-muted">Journaliste de formation, elle assure la qualité éditoriale des articles et coordonne les contributions externes.</p>
+                </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                <div class="team-card h-100">
+                    <div class="bloc-image mb-3">
+                        <img src="../images/equipe2.jpeg" class="team-img" alt="Félix Dossou">
+                    </div>
+                    <h5>Félix Dossou</h5>
+                    <p class="role green">Photographe / Vidéaste</p>
+                    <p class="text-muted">Photographe passionné, il parcourt le Bénin à la rencontre des acteurs du changement pour immortaliser leurs histoires.</p>
+                </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                <div class="team-card h-100">
+                    <div class="bloc-image mb-3">
+                        <img src="../images/equipe3.jpeg" class="team-img" alt="Félix Dossou">
+                    </div>
+                    <h5>Aïcha Kanaté</h5>
+                    <p class="role green">Fondatrice & Coordination Générale</p>
+                    <p class="text-muted">Béninoise résidant en France, elle a lancé Fièrement Béninoise en 2022 avec la vision de connecter la diaspora et le pays.</p>
+                </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3 ">
+                <div class="team-card h-100">
+                    <div class="bloc-image mb-3">
+                        <img src="../images/equipe4.jpeg" class="team-img" alt="Félix Dossou">
+                    </div>
+                    <h5>Marcel Houngbo</h5>
+                    <p class="role green">Community Manager & Communication Digitale</p>
+                    <p class="text-muted">Diplômé en marketing digital, il gère la présence de l'initiative sur les réseaux sociaux et online.</p>
+                </div>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+    
+    <!-- Nos valeurs -->
+    <section class="valeurs">
+
+
+    </section>
+
+
+   <section id="historique" style="  text-align: center;">
+  <h2 style="color: green;">Nos valeurs</h2>
+  <div style="background-color: #a3903f; display: flex; flex-wrap: wrap; justify-content: center; gap: 5rem; margin-top: 2rem; padding: 50px 0px;">
+
+
+    <div style="background: white; border-radius: 2rem; padding: 1.5rem; width: 350px;">
+      <h3>✨ Fierté</h3>
+      <p>
+        Promouvoir avec dignité et respect l’identité béninoise. <br>
+        Nous croyons que chaque citoyen, au pays ou dans la diaspora, porte en lui une richesse culturelle, historique et humaine inestimable. <br>
+        La plateforme valorise les langues, traditions, histoires et savoir-faire béninois dans toute leur diversité, afin de renforcer la confiance en soi et le rayonnement du Bénin à travers le monde.
+      </p>
+    </div>
+
+    <div style="background: white; border-radius: 2rem; padding: 1.5rem; width: 350px;">
+      <h3>🤝 Solidarité</h3>
+      <p>
+        Mettre l’accent sur l’unité et le soutien mutuel. <br>
+        Face aux défis communs, l’entraide est notre force. <br>
+        Nous créons un espace où les acteurs du changement peuvent se connecter, s’appuyer, collaborer et construire ensemble. <br>
+        Qu’il s’agisse de projets, de missions ou de ressources, chaque contribution alimente une chaîne de solidarité entre les générations, les régions, et la diaspora.
+      </p>
+    </div>
+
+    <div style="background: white; border-radius: 2rem; padding: 1.5rem; width: 350px;">
+      <h3>💡 Innovation</h3>
+      <p>
+        Encourager les idées créatives et disruptives. <br>
+        La jeunesse béninoise regorge d’ingéniosité. <br>
+        Nous encourageons toutes les formes de créativité, qu’elles soient technologiques, sociales, culturelles ou entrepreneuriales. <br>
+        L’innovation est un levier d’autonomie et de transformation durable.
+      </p>
+    </div>
+
+    <div style="background: white; border-radius: 2rem; padding: 1.5rem; width: 350px;">
+      <h3>🔥 Engagement</h3>
+      <p>
+        Valoriser l’action citoyenne et le leadership responsable. <br>
+        Le changement naît de ceux qui s’impliquent. <br>
+        Notre plateforme soutient celles et ceux qui agissent pour leurs communautés : porteurs de projets, bénévoles, créateurs d’impact. <br>
+        L’engagement est reconnu, valorisé et célébré comme une force motrice pour le progrès collectif.
+      </p>
+    </div>
+
+    <div style="background: white; border-radius: 2rem; padding: 1.5rem; width: 350px;">
+      <h3>🪞 Transparence</h3>
+      <p>
+        Garantir l’authenticité des contenus et des contributeurs. <br>
+        La confiance est au cœur de nos échanges. <br>
+        Nous veillons à ce que chaque publication reflète une intégrité et une créativité vérifiée et responsable. <br>
+        Nos outils numériques renforcent cette exigence et aident à créer de notre communauté grandissante un espace sain et éthique.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+       <!-- Footer -->
+    <footer class="footer px-5">
+      <div class="container-fluid">
+        <div class="row">
+
+          <div class="col-md-3 mb-4">
+            <h5>Fièrement Béninois</h5>
+            <p>
+              Nous sommes une équipe de passionnés déterminés à partager les
+              histoires qui façonnent notre nation et à créer un contenu de
+              qualité qui célèbre le Bénin.
+            </p>
+            <div class="social-icons">
+              <a href="https://www.linkedin.com/company/fierementbeninois/" target="_blank"><i class="bi bi-linkedin"></i></a>
+              <a href="https://www.tiktok.com/@fierementbeninois?_t=ZM-8w9PeXDwyFJ&_r=1" target="_blank"><i class="bi bi-tiktok"></i></a>
+              <a href="https://www.instagram.com/fierementbj/?igsh=ZGtkZDFrd3FhaTJj#" target="_blank"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-facebook" target="_blank"></i></a>
+            </div>
+            <div class="list-unstyled mt-4">
+              <li><a href="#">Mention légales</a></li>
+              <li><a href="#">Politique de confidentialité</a></li> 
+            </div>
+          </div>
+
+          <!-- Liens Rapides -->
+          <div class="col-md-3 mb-4">
+            <h5>Liens Rapides</h5>
+            <ul class="list-unstyled">
+              <li class="mb-3"><a href="#">Accueil</a></li>
+              <li class="mb-3"><a href="#">À propos</a></li>
+              <li class="mb-3"><a href="#">Actualités</a></li>
+              <li class="mb-3"><a href="#">Communauté</a></li>
+              <li class="mb-3"><a href="#">Benin Diaspora</a></li>
+              <li class="mb-3"><a href="#">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Catégories -->
+          <div class="col-md-3 mb-4">
+            <h5>Catégories</h5>
+            <ul class="list-unstyled">
+              <li class="mb-3"><a  href="#">Portraits</a></li>
+              <li class="mb-3"><a href="#">Initiatives</a></li>
+              <li class="mb-3"><a href="#">Innovation</a></li>
+              <li class="mb-3"><a href="#">Evénements</a></li>
+              <li class="mb-3"><a href="#">Communications</a></li>
+              <li class="mb-3"><a href="#">Collaborations</a></li>
+              <li class="mb-3"><a href="#">Culture</a></li>
+            </ul>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="col-md-3 mb-4">
+            <h5>Newsletter</h5>
+            <p>
+              Inscrivez-vous à notre newsletter pour recevoir nos dernières
+              actualités.
+            </p>
+            <form>
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Votre email"
+              />
+              <button class="btn mt-4">S’inscrire</button>
+            </form>
+          </div>
+        </div>
+
+        <hr />
+        <div class="text-center">
+          © 2025 Fièrement Béninois. Tous droits réservés.
+        </div>
+      </div>
+    </footer>
+
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    />
+
+    <!--Scripts-->
+    <script src="../js/bootstrap.bundle.min.js"></script>
+
+    <script>
+
+      const fadeIns = document.querySelectorAll(".fade-in");
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.style.animationPlayState = "running";
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.2 }
+      );
+
+      fadeIns.forEach((el) => {
+        el.style.animationPlayState = "paused";
+        observer.observe(el);
+      });
+
+      const scrollContainer = document.getElementById("scrolling-nav");
+      const scrollLeftBtn = document.querySelector(".scroll-left");
+      const scrollRightBtn = document.querySelector(".scroll-right");
+
+      scrollLeftBtn.addEventListener("click", () => {
+        scrollContainer.scrollBy({ left: -200, behavior: "smooth" });
+      });
+
+      scrollRightBtn.addEventListener("click", () => {
+        scrollContainer.scrollBy({ left: 200, behavior: "smooth" });
+      });
+
+      const searchIcon = document.querySelector(".search-icon");
+      const searchInput = document.querySelector(".search-input");
+
+      searchIcon.addEventListener("click", (e) => {
+        e.stopPropagation();
+        searchInput.classList.toggle("show");
+        if (searchInput.classList.contains("show")) {
+          searchInput.focus();
+        }
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!searchInput.contains(e.target) && !searchIcon.contains(e.target)) {
+          searchInput.classList.remove("show");
+        }
+      });
+
+      scrollContainer.addEventListener("scroll", () => {
+        searchInput.classList.remove("show");
+      });
+
+      const langToggle = document.getElementById("lang-toggle");
+      langToggle.addEventListener("click", () => {
+        const flag = langToggle.querySelector("img");
+        const label = langToggle.querySelector("span");
+        if (label.textContent.trim() === "Fr") {
+          flag.src = "https://flagcdn.com/gb.svg";
+          flag.alt = "English";
+          label.textContent = "En";
+        } else {
+          flag.src = "https://flagcdn.com/fr.svg";
+          flag.alt = "Français";
+          label.textContent = "Fr";
+        }
+      });
+
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>

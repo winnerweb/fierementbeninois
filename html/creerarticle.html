@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Créer une publication</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"> 
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/stylesbenindiapo.css" />
+  <style>
+    .tab-button {
+      border: none;
+      background: none;
+      font-weight: 500;
+      margin-right: 20px;
+      padding-bottom: 5px;
+    }
+
+    .tab-button.active {
+      border-bottom: 2px solid black;
+    }
+
+    .form-control,
+    .form-control:focus {
+      border-radius: 20px;
+      box-shadow: none;
+      border: 1px solid #e0e0e0;
+    }
+
+    textarea.form-control {
+      min-height: 200px;
+    }
+
+    .btn-custom {
+      border-radius: 25px;
+      padding: 10px 20px;
+      font-weight: 500;
+      min-width: 150px;
+    }
+
+    .btn-outline-secondary {
+      border: 1px solid #ccc;
+      color: #555;
+      background-color: white;
+    }
+
+    .btn-outline-secondary:hover {
+      background-color: #f0f0f0;
+    }
+
+    .btn-primary {
+      background-color: black;
+      border: none;
+    }
+
+    .btn-primary:hover {
+      background-color: #333;
+    }
+
+    .form-section {
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .tab-divider {
+      border-bottom: 1px solid #ccc;
+      margin-bottom: 20px;
+    }
+
+    .tab-content > div {
+      display: none;
+    }
+
+    .tab-content > .active {
+      display: block;
+    }
+  </style>
+</head>
+<body class="">
+
+    <!-- Top Navigation -->
+    <header >
+      <nav class="navbar navbar-expand-lg navbar-light bg-white py-2">
+        <div class="container">
+          <a class="navbar-brand" href="benindiapo.html">
+            <img src="../images/logo1.png" alt="Fièrement Beninois" height="50" />
+          </a>
+          
+          <div class="search-container mx-auto d-none d-md-block">
+            <div class="input-group">
+              <input
+                type="text"
+                class="form-control border-end-0 rounded-start-4"
+                placeholder="Recherche"
+                aria-label="Recherche"
+              />
+              <button class="btn btn-outline-secondary border-start-0 rounded-end-4" type="button">
+                <i class="bi bi-search"></i>
+              </button>
+            </div>
+          </div>
+          
+          <div class="d-flex align-items-center">
+            <div class="chat-icon me-3">
+              <span class="badge bg-light text-dark rounded-circle p-2">
+                <i class="bi bi-chat-dots"></i>
+              </span>
+            </div>
+            
+            <button class="btn btn-light me-3 d-none d-md-block" onclick="window.location.href='creerarticle.html'">
+              <i class="bi bi-plus-lg me-1"></i> Créer
+            </button>
+            
+            <div class="notification-icon me-3">
+              <i class="bi bi-bell"></i>
+            </div>
+            
+            <div class="dropdown">
+              <a
+                href="#"
+                class="d-flex align-items-center text-decoration-none dropdown-toggle"
+                id="userDropdown"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                <img
+                  src="https://i.pravatar.cc/40?img=68"
+                  alt="Profile"
+                  class="rounded-circle"
+                  width="40"
+                  height="40"
+                />
+              </a>
+              <ul class="dropdown-menu">
+      <li class="text-center">
+        <img src="https://i.pravatar.cc/40?img=68" alt="Profil" class="profile-img mb-2">
+        <div>voir le profil</div>
+      </li>
+      <hr class="divider">
+      <li><a class="dropdown-item" href="#"><i class="bi bi-person"></i> Modifier le profil</a></li>
+      <li><a class="dropdown-item" href="#"><i class="bi bi-calendar-event"></i> Créer un Événement</a></li>
+      <hr class="divider">
+      <li><a class="dropdown-item" href="#"><i class="bi bi-box-arrow-right"></i> Se déconnecter</a></li>
+      <hr class="divider">
+      <li><a class="dropdown-item" href="#"><i class="bi bi-gear"></i> Paramètres</a></li>
+      <hr class="divider">
+      <li class="text-center"><a href="#" class="dropdown-item text-dark">Essayer <span class="beta">FB Pro BETA</span></a></li>
+    </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+      
+      <!-- Secondary Navigation -->
+      <div class="secondary-nav">
+        <div class="container">
+          <nav class="nav-categories">
+            <ul class="nav">
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Tous</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Diaspora</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Ressources</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Entrepreneuriats</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Innovation</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Événements</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Communications</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Collaborations</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Culture</a>
+              </li>
+            </ul>
+            <div class="search-icon d-none d-md-block">
+              <i class="bi bi-search"></i>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+
+
+
+    <!-- Main Content -->
+    <main class="container-fluid p-5">
+      <div class="row">
+        <!-- Left Sidebar -->
+        <div class="col-lg-2 d-none d-lg-block">
+          <div class="left-sidebar">
+            <ul class="nav flex-column">
+              <li class="nav-item">
+                <a href="benindiapo.html" class="nav-link">
+                  <i class="bi bi-house-door"></i>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link">
+                  <i class="bi bi-bar-chart"></i>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="#" class="nav-link">
+                  <i class="bi bi-compass"></i>
+                </a>
+              </li>
+            </ul>
+            
+            <div class="sidebar-divider my-3"></div>
+            
+            <div class="sidebar-category">
+              <h6 class="sidebar-heading">Communauté</h6>
+              <i class="bi bi-chevron-down"></i>
+            </div>
+            
+            <div class="sidebar-divider my-3"></div>
+            
+            <div class="sidebar-category">
+              <h6 class="sidebar-heading">Dernièrement</h6>
+              <i class="bi bi-chevron-down"></i>
+            </div>
+            
+            <div class="sidebar-divider my-3"></div>
+            
+            <div class="sidebar-category">
+              <h6 class="sidebar-heading">Ressources</h6>
+              <i class="bi bi-chevron-down"></i>
+            </div>
+          </div>
+        </div>
+        
+      
+        <div class="form-section mt-5 ">
+    <h6 class="mb-5"><strong>Créer une publication</strong></h6>
+
+    <div class="d-flex tab-divider mt-3">
+      <button class="tab-button active" data-tab="texte">Texte</button>
+      <button class="tab-button" data-tab="media">Image et vidéo</button>
+      <button class="tab-button" data-tab="lien">Lien</button>
+    </div>
+
+    <div class="tab-content">
+      <!-- Texte -->
+      <div class="active" id="texte">
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Titre">
+        </div>
+        <div class="mb-3">
+          <textarea class="form-control" placeholder="corps du texte"></textarea>
+        </div>
+      </div>
+
+      <!-- Image et Vidéo -->
+      <div id="media">
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Titre">
+        </div>
+        <div class="mb-3">
+          <input type="file" class="form-control" accept="image/*,video/*">
+        </div>
+        <div class="mb-3">
+          <textarea class="form-control" placeholder="Ajouter une description..."></textarea>
+        </div>
+      </div>
+
+      <!-- Lien -->
+      <div id="lien">
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Titre">
+        </div>
+        <div class="mb-3">
+          <input type="url" class="form-control" placeholder="Collez le lien ici">
+        </div>
+        <div class="mb-3">
+          <textarea class="form-control" placeholder="Ajoutez un commentaire ou contexte..."></textarea>
+        </div>
+      </div>
+    </div>
+
+    <!-- Boutons -->
+    <div class="d-flex justify-content-between mt-4">
+      <button class="btn btn-outline-secondary btn-custom">Enregistré le Brouillon</button>
+      <button class="btn btn-primary text-white btn-custom">Publier</button>
+    </div>
+  </div>
+
+        
+      </div>
+    </main>
+
+
+
+  <script>
+    // Gestion des onglets
+    const tabButtons = document.querySelectorAll('.tab-button');
+    const tabContents = document.querySelectorAll('.tab-content > div');
+
+    tabButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        // Active le bon bouton
+        tabButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+
+        // Affiche le contenu correspondant
+        const tabId = button.getAttribute('data-tab');
+        tabContents.forEach(content => {
+          content.classList.remove('active');
+          if (content.id === tabId) {
+            content.classList.add('active');
+          }
+        });
+      });
+    });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

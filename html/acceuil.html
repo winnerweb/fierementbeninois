@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fièmrement Béninois | Acceuil</title>
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" />
+
+    <link rel="stylesheet" href="../css/bootstrap.min.css" />
+    <link rel="stylesheet" href="../css/styleacceuil.css" />
+  </head>
+  <body>
+
+     <!-- Header -->
+    <header>
+      <nav class="navbar navbar-expand-lg w-100 shadow bg-body px-5">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="acceuil.html">
+            <img src="../images/logo1.png" alt="logo" width="120" height="96" />
+          </a>
+
+          <div
+            class="offcanvas offcanvas-end"
+            tabindex="-1"
+            id="offcanvasNavbar"
+            aria-labelledby="offcanvasNavbarLabel"
+          >
+            <div class="offcanvas-header">
+              <img
+                src="../images/logo1.png"
+                alt="logo"
+                width="120"
+                height="96"
+              />
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="offcanvas-body">
+              <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+                <li class="nav-item">
+                  <a
+                    class="nav-link fs-5"
+                    aria-current="page"
+                    href="acceuil.html"
+                    >Acceuil</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link fs-5" href="apropos.html">A propos</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link fs-5" href="actualite.html">Actualités</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link fs-5" href="benindiapo.html">Bénin Dispora</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link fs-5" href="contact.html">Contacts</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <a class="login-button me-4 button-inscrir " href="inscription.html"
+            >S'inscrire</a
+          >
+          <a class="button-connexion" href="connexion.html">Se connecter</a>
+
+          <button
+            class="btn btn-outline-success d-flex align-items-center gap-1 ms-2"
+            id="lang-toggle"
+          >
+            <img src="https://flagcdn.com/fr.svg" alt="Français" width="20" />
+            <span>Fr</span>
+          </button>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            style="border: none; box-shadow: none"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasNavbar"
+            aria-controls="offcanvasNavbar"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- barre secondaire -->
+
+    <div class="subnav w-100">
+      <button class="scroll-btn scroll-left d-flex d-lg-none">
+        <i class="bi bi-chevron-left"></i>
+      </button>
+
+      <div
+        id="scrolling-nav"
+        class="scrolling-nav d-flex flex-nowrap align-items-center px-4 py-2"
+      >
+        <a class="nav-link" href="#">Tous</a>
+        <a class="nav-link" href="#">Diaspora</a>
+        <a class="nav-link" href="#">Ressources</a>
+        <a class="nav-link" href="#">Entreprenariats</a>
+        <a class="nav-link" href="#">Innovation</a>
+        <a class="nav-link" href="#">Événements</a>
+        <a class="nav-link" href="#">Communications</a>
+        <a class="nav-link" href="#">Collaborations</a>
+        <a class="nav-link" href="#">Culture</a>
+
+        <div class="search-toggle ms-3">
+          <i class="bi bi-search search-icon"></i>
+          <input
+            type="text"
+            class="form-control search-input ms-2"
+            placeholder="Rechercher..."
+          />
+        </div>
+      </div>
+
+      <button class="scroll-btn scroll-right d-flex d-lg-none">
+        <i class="bi bi-chevron-right"></i>
+      </button>
+    </div>
+
+    <main class="">
+
+      <!-- Session héro -->
+      <section class="container-fluid hero p-5">
+        <div class="row d-flex align-items-center herotext">
+          <div class="col-12 col-lg-4 text-center text-lg-start mb-4 mb-lg-0 gauche">
+            <h6 class="text1">Bienvenue sur</h6>
+            <h2 class="fw-bold text2">Fièrement Béninois</h2>
+            <p class="mt-3 text3">
+              La Plateforme qui réunit les passionnés du Bénin, fièrement ancrés
+              dans leur identité béninoise
+            </p>
+            <a href="inscription.html" class="btn1 btn-custom px-4 py-2 mt-3">Rejoignez-nous</a>
+          </div>
+
+          <!-- Grille d’images -->
+          <div
+            class="col-12 col-lg-8 d-flex flex-wrap justify-content-center justify-content-lg-end"
+          >
+            <div class="grid-container">
+              <div class="image-container rounded-top-left">
+                <img
+                  src="../images/acceuilhero1.png"
+                  class="img-fluid"
+                  alt="Image 1"
+                />
+              </div>
+              <div class="image-container rounded-custom">
+                <img
+                  src="../images/bio-guera-1.jpg"
+                  class="img-fluid"
+                  alt="Image 2"
+                />
+              </div>
+              <div class="image-container rounded-top-right">
+                <img
+                  src="../images/acceuilhero3.png"
+                  class="img-fluid"
+                  alt="Image 3"
+                />
+              </div>
+              <div class="image-container rounded-bottom-left">
+                <img src="../images/acceuilhero4.png" class="img-fluid" alt="Image 4" />
+              </div>
+              <div class="image-container rounded-custom">
+                <img
+                  src="../images/acceuilhero5.png"
+                  class="img-fluid"
+                  alt="Image 5"
+                />
+              </div>
+              <div class="image-container rounded-bottom-right">
+                <img
+                  src="../images/arméamazone.jpg"
+                  class="img-fluid"
+                  alt="Image 3"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Session A la urne -->
+      <section class="alaurne container-fluid py-5">
+
+        <div class="section-header mb-5 px-5">
+          <div class="line-title">
+            <div class="line"></div>
+            <h3 class="title fw-bold">A La Une</h3>
+            <div class="line"></div>
+          </div>
+          <button class="btn">Voir plus</button>
+        </div>
+
+        <div class="row d-flex justify-content-around">
+
+          <!--Debut article-->
+          <div
+            class="card px-0 mb-4 border-0 shadow p-3 mb-5 bg-body rounded pt-0"
+            style="width: 20rem" data-toggle="modal" data-target="#articleModal1"
+          >
+            <div class="ps-3">
+              <div class="d-flex flex-row align-items-center mt-3">
+                <div class="logomini">
+                  <img
+                    src="../images/logo1.png"
+                    alt="logo"
+                    width="16"
+                    height="10"
+                    class=""
+                  />
+                </div>
+                <span class="ms-2">Fièrement Béninois</span>
+              </div>
+              <p class="card-text">
+                <small class="text-body-secondary ms-5">Il y à 3 min</small>
+              </p>
+            </div>
+            <div class="w-100 h-50">
+              <img
+                src="../images/urne1.jpeg"
+                class="card-img-top rounded-0 w-100 h-100"
+                alt="..."
+              />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">
+                Le Kataklè, Trésor royal du Bénin, réintègre le patrimoine national
+              </h5>
+              <p class="card-text">
+                La 27ème pièce du Trésor royal d’Abomey, butain de guerre de la troupe du Général Dodds, 
+                vient de retrouver le sol de ses aïeux après plus de 133 ans. Localisé au Musée national de 
+                Finlande grâce à un travail de traçabilité adossé aux mécanismes de coopération ...
+              </p>
+            </div>
+          </div>
+
+          <!-- MODALE ARTICLE COMPLET -->
+            <div class="modal fade" id="articleModal1" tabindex="-1" aria-labelledby="articleModal1Label" aria-hidden="true">
+              <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h5 class="modal-title" id="articleModal1Label">Le Kataklè, Trésor royal du Bénin, réintègre le patrimoine national</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Fermer">
+                      <span aria-hidden="true">&times;</span>
+                    </button>
+                  </div>
+                  <div class="modal-body">
+                    <img src="../images/urne1.jpeg" class="img-fluid mb-3" alt="...">
+                    <p><strong>Publié par Fierement Beninois</strong> · Il y a 7h</p>
+                    <p>
+                      La 27ème pièce du Trésor royal d’Abomey, butain de guerre de la troupe du Général Dodds, 
+                      vient de retrouver le sol de ses aïeux après plus de 133 ans. Localisé au Musée national de
+                      Finlande grâce à un travail de traçabilité adossé aux mécanismes de coopération internationale
+                       entre des Institutions muséales, le Kataklè a été officiellement restitué au Bénin par la République 
+                       de Finlande 🇫🇮. La cérémonie de restitution s’est tenue ce mardi 13 mai 2025, au Palais de la Marina à Cotonou,
+                        dans une atmosphère sobre mais chargée d’émotion. Le Kataklè rejoint ainsi les 26 œuvres déjà restituées, 
+                        renforçant le processus de réappropriation du patrimoine culturel béninois. L’importance de cette œuvre ne 
+                        réside pas uniquement dans sa valeur historique ou artistique, mais aussi dans la manière dont elle vient 
+                        réintégrer notre récit national, enrichir notre mémoire vivante et raviver notre héritage commun. 
+                        Bravo aux équipes béninoises et finlandaises dont l’engagement et la coopération exemplaire ont permis ce retour historique.
+                    </p>
+
+                    <div class="d-flex justify-content-around mt-4">
+                      <button class="btn btn-outline-primary"><i class="bi bi-hand-thumbs-up"></i> J'aime</button>
+                      <button class="btn btn-outline-secondary"><i class="bi bi-chat"></i> Commenter</button>
+                      <button class="btn btn-outline-success"><i class="bi bi-share"></i> Partager</button>
+                    </div>
+
+                    <div class="mt-4">
+                      <h6>Commentaires</h6>
+                      <textarea class="form-control" rows="3" placeholder="Écrire un commentaire..."></textarea>
+                      <button class="btn btn-sm btn-success mt-2">Envoyer</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!--Fin article-->
+
+
+             <!--Debut article-->
+          <div
+            class="card px-0 mb-4 border-0 shadow p-3 mb-5 bg-body rounded pt-0"
+            style="width: 20rem" data-toggle="modal" data-target="#articleModal2"
+          >
+            <div class="ps-3">
+              <div class="d-flex flex-row align-items-center mt-3">
+                <div class="logomini">
+                  <img
+                    src="../images/logo1.png"
+                    alt="logo"
+                    width="16"
+                    height="10"
+                    class=""
+                  />
+                </div>
+                <span class="ms-2">Fièrement Béninois</span>
+              </div>
+              <p class="card-text">
+                <small class="text-body-secondary ms-5">Il y à 08h</small>
+              </p>
+            </div>
+            <div class="w-100 h-50">
+              <img
+                src="../images/urne2.webp"
+                class="card-img-top rounded-0 w-100 h-100"
+                alt="..."
+              />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">
+                Africa CEO Forum à Abidjan, Le Bénin est présent sous la bannière “Choose Benin” 
+              </h5>
+              <p class="card-text">
+                Au cœur du Sofitel Abidjan Hôtel Ivoire, le stand du Bénin attire de nombreux opérateurs
+                 économiques venus découvrir les opportunités d’investissement qu’offre le pays. Porté ...
+              </p>
+            </div>
+          </div>
+
+          <!-- MODALE ARTICLE COMPLET -->
+            <div class="modal fade" id="articleModal2" tabindex="-1" aria-labelledby="articleModal1Label" aria-hidden="true">
+              <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h5 class="modal-title" id="articleModal1Label">Africa CEO Forum à Abidjan, Le Bénin est présent sous la bannière “Choose Benin” </h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Fermer">
+                      <span aria-hidden="true">&times;</span>
+                    </button>
+                  </div>
+                  <div class="modal-body">
+                    <img src="../images/urne2.webp" class="img-fluid mb-3" alt="...">
+                    <p><strong>Publié par Fierement Beninois</strong> · Il y a 8h</p>
+                    <p>
+                      Au cœur du Sofitel Abidjan Hôtel Ivoire, le stand du Bénin attire de nombreux opérateurs 
+                      économiques venus découvrir les opportunités d’investissement qu’offre le pays. Porté par 
+                      une stratégie ambitieuse de transformation économique, le Bénin séduit par sa stabilité, 
+                      ses réformes structurelles et son dynamisme. Depuis l’ouverture de l’événement, l’affluence 
+                      autour du stand témoigne de l’intérêt grandissant pour le Bénin, une terre d’opportunités économiques. 
+                      Rendez-vous sur le stand “Choose Benin” pour découvrir les projets phares, les secteurs porteurs et les 
+                      nombreux avantages qu’offre le Bénin aux investisseurs.
+                    </p>
+
+                    <div class="d-flex justify-content-around mt-4">
+                      <button class="btn btn-outline-primary"><i class="bi bi-hand-thumbs-up"></i> J'aime</button>
+                      <button class="btn btn-outline-secondary"><i class="bi bi-chat"></i> Commenter</button>
+                      <button class="btn btn-outline-success"><i class="bi bi-share"></i> Partager</button>
+                    </div>
+
+                    <div class="mt-4">
+                      <h6>Commentaires</h6>
+                      <textarea class="form-control" rows="3" placeholder="Écrire un commentaire..."></textarea>
+                      <button class="btn btn-sm btn-success mt-2">Envoyer</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!--Fin article-->
+
+             <!--Debut article-->
+          <div
+            class="card px-0 mb-4 border-0 shadow p-3 mb-5 bg-body rounded pt-0"
+            style="width: 20rem" data-toggle="modal" data-target="#articleModal3"
+          >
+            <div class="ps-3">
+              <div class="d-flex flex-row align-items-center mt-3">
+                <div class="logomini">
+                  <img
+                    src="../images/logo1.png"
+                    alt="logo"
+                    width="16"
+                    height="10"
+                    class=""
+                  />
+                </div>
+                <span class="ms-2">Fièrement Béninois</span>
+              </div>
+              <p class="card-text">
+                <small class="text-body-secondary ms-5">Il y à 3 min</small>
+              </p>
+            </div>
+            <div class="w-100 h-50">
+              <img
+                src="../images/urne3.jpeg"
+                class="card-img-top rounded-0 w-100 h-100"
+                alt="..."
+              />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">
+                Africa CEO Forum à Abidjan | Le Bénin vous donne rendez-vous en Salle Abidjan du Sofitel 
+                Abidjan Hôtel Ivoire pour la session "Invest in Benin" 
+              </h5>
+              <p class="card-text">
+                Ce mardi 13 mai de 14h30 à 16h, le Bénin animera une session "#InvestinBenin", 
+                dans le cadre de sa participation à l’Africa CEO Forum. La session sera honorée par la présence de Madame 
+              </p>
+            </div>
+          </div>
+
+          <!-- MODALE ARTICLE COMPLET -->
+            <div class="modal fade" id="articleModal3" tabindex="-1" aria-labelledby="articleModal1Label" aria-hidden="true">
+              <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h5 class="modal-title" id="articleModal1Label">
+                      Africa CEO Forum à Abidjan | Le Bénin vous donne rendez-vous en Salle Abidjan 
+                      du Sofitel Abidjan Hôtel Ivoire pour la session "Invest in Benin" 
+                    </h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Fermer">
+                      <span aria-hidden="true">&times;</span>
+                    </button>
+                  </div>
+                  <div class="modal-body">
+                    <img src="../images/urne3.jpeg" class="img-fluid mb-3" alt="...">
+                    <p><strong>Publié par Fierement Beninois</strong> · Il y a 7h</p>
+                    <p>
+                      Ce mardi 13 mai de 14h30 à 16h, le Bénin animera une session "#InvestinBenin", dans le cadre de sa participation
+                       à l’Africa CEO Forum. <br>La session sera honorée par la présence de Madame Aurelie I. ADAM SOULE, Ministre du Numérique
+                        et de la Digitalisation de la République du Bénin <br> <br>🎤 Les intervenants du panel sont : <br>👉🏿M. Sindé Chekete, Directeur 
+                        Général de l’ APIEx BENIN <br>👉🏿Mme Juliette Peron, Directrice Générale du Sofitel Cotonou Marina Hotel & Spa <br>👉🏿M. Oswald Louéké, 
+                        Président du Conseil d’administration de OGL Holding Ltd, <br>👉🏿M. Vireshwar Joshi , Directeur Général de Bénin Textile SA (Btex) <br>
+                        <br>La session sera modérée par M. Marc Wabi Associé gérant du cabinet Adenka - Audit & Conseils et animée par Mme Rayana Assi en tant
+                         que maîtresse de cérémonie. <br><br>📌Prenez le rendez-vous à 14h30 en Salle Abidjan pour découvrir les opportunités économiques du Bénin.
+                    </p>
+
+                    <div class="d-flex justify-content-around mt-4">
+                      <button class="btn btn-outline-primary"><i class="bi bi-hand-thumbs-up"></i> J'aime</button>
+                      <button class="btn btn-outline-secondary"><i class="bi bi-chat"></i> Commenter</button>
+                      <button class="btn btn-outline-success"><i class="bi bi-share"></i> Partager</button>
+                    </div>
+
+                    <div class="mt-4">
+                      <h6>Commentaires</h6>
+                      <textarea class="form-control" rows="3" placeholder="Écrire un commentaire..."></textarea>
+                      <button class="btn btn-sm btn-success mt-2">Envoyer</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!--Fin article-->
+
+             <!--Debut article-->
+          <div
+            class="card px-0 mb-4 border-0 shadow p-3 mb-5 bg-body rounded pt-0"
+            style="width: 20rem" data-toggle="modal" data-target="#articleModal4"
+          >
+            <div class="ps-3">
+              <div class="d-flex flex-row align-items-center mt-3">
+                <div class="logomini">
+                  <img
+                    src="../images/logo1.png"
+                    alt="logo"
+                    width="16"
+                    height="10"
+                    class=""
+                  />
+                </div>
+                <span class="ms-2">Fièrement Béninois</span>
+              </div>
+              <p class="card-text">
+                <small class="text-body-secondary ms-5">Il y à 3 min</small>
+              </p>
+            </div>
+            <div class="w-100 h-50">
+              <img
+                src="../images/urne4.jpeg"
+                class="card-img-top rounded-0 w-100 h-100"
+                alt="..."
+              />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">
+                ImpactPositif || L’application Ki@, une innovation au service des acteurs économiques agricoles béninois !
+              </h5>
+              <p class="card-text">
+                Le vendredi 25 avril 2025, l’hôtel Bénin Royal Hôtel de Cotonou a accueilli la conférence de presse de clôture du projet BoMeF-AGriDI, une ...
+              </p>
+            </div>
+          </div>
+
+          <!-- MODALE ARTICLE COMPLET -->
+            <div class="modal fade" id="articleModal4" tabindex="-1" aria-labelledby="articleModal1Label" aria-hidden="true">
+              <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h5 class="modal-title" id="articleModal1Labe4">
+                      ImpactPositif || L’application Ki@, une innovation au service des acteurs économiques agricoles béninois !
+                    </h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Fermer">
+                      <span aria-hidden="true">&times;</span>
+                    </button>
+                  </div>
+                  <div class="modal-body">
+                    <img src="../images/urne4.jpeg" class="img-fluid mb-3" alt="...">
+                    <p><strong>Publié par Fierement Beninois</strong> · Il y a 12h</p>
+                    <p>
+                      Le vendredi 25 avril 2025, l’hôtel Bénin Royal Hôtel de Cotonou a accueilli la conférence de presse de clôture
+                       du projet BoMeF-AGriDI, une initiative portée par Africa Green Corporation SA avec le soutien de l’Union européenne
+                        à travers le projet AGriDI. <br> <br> 📌Objectif : améliorer l’accès à l’information sur les marchés agricoles via la téléphonie
+                         mobile, au bénéfice des producteurs, transformateurs et commerçants de riz et de maïs à travers tout le Bénin. Cette 
+                        <br><br> cérémonie de clôture a été marquée par : <br> 👉🏿 la présentation officielle de l’application mobile Ki@, qui permet d’accéder
+                          en temps réel aux prix du riz et du maïs sur six marchés du nord Bénin ; <br> 👉🏿 la mise en lumière des résultats concrets du
+                           projet, fruits d’un travail de terrain rigoureux ; <br> 👉🏿 le plan de durabilité dévoilé pour garantir la continuité des impacts ;
+                            <br>👉🏿 des témoignages de bénéficiaires venus partager leur expérience. <br> <br> Avec 13 024 acteurs économiques formés, 7 615 enrôlés 
+                            sur Ki@ et plus de 1 500 utilisateurs actifs, le projet BoMeF-AGriDI illustre l’impact tangible du numérique au service d’une
+                             agriculture plus connectée, plus inclusive, plus durable. <br> <br> Bravo 👏 à Africa Green Corporation SA et à tous les partenaires 
+                             engagés pour cette belle avancée dans la digitalisation du secteur agricole béninois. 
+                    </p>
+
+                    <div class="d-flex justify-content-around mt-4">
+                      <button class="btn btn-outline-primary"><i class="bi bi-hand-thumbs-up"></i> J'aime</button>
+                      <button class="btn btn-outline-secondary"><i class="bi bi-chat"></i> Commenter</button>
+                      <button class="btn btn-outline-success"><i class="bi bi-share"></i> Partager</button>
+                    </div>
+
+                    <div class="mt-4">
+                      <h6>Commentaires</h6>
+                      <textarea class="form-control" rows="3" placeholder="Écrire un commentaire..."></textarea>
+                      <button class="btn btn-sm btn-success mt-2">Envoyer</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!--Fin article-->
+
+
+        </div>
+      </section>
+
+  <!-- SECTION DERNIÈREMENT -->
+    <section class="dernierement-section container" id="dernierement">
+      <h3 class="mb-4 fw-bold">Dernièrement</h3>
+
+      <div class="cards-container">
+        <!-- Carte principale -->
+        <div class="main-card fade-in">
+          <img src="../images/dernier1.jpeg" alt="Danseuses" />
+          <div class="mt-3">
+            <p class="text-success fw-semibold small mb-1">
+              Développement Économique
+            </p>
+            <h6 class="fw-bold">Cotonou accueille l’édition 2025 de l’ Africa SME Champions Forum !</h6>
+            <p class="text-muted small mb-0">
+              La 10ᵉ édition de l’ AFRICA SME CHAMPIONS FORUM s’est ouverte hier, 8 mai 2025, au Sofitel Cotonou
+              Marina Hotel & Spa. L’événement, lancé en présence de M. Abdoulaye Bio Tchané, Ministre d’État 
+            </p>
+          </div>
+        </div>
+
+        <!-- Cartes secondaires -->
+        <div class="right-cards">
+          <div class="mini-card fade-in">
+            <img src="../images/dernier2.jpeg" alt="Danseurs" class="mini-img" />
+            <div>
+              <p class="text-success fw-semibold small mb-1">
+                 Tresors Royaux Benin | Le Kataklè, tabouret royal cérémoniel, officiellement restitué au Bénin
+              </p>
+              <p class="text-muted small">
+                En novembre 2021, à la demande du gouvernement Béninois, la République française a restitué 
+                au Bénin un ensemble de vingt-six (26) œuvres sur les vingt-sept (27) prises par le Colonel Dodds.
+              </p>
+            </div>
+          </div>
+
+          <div class="mini-card fade-in">
+            <img src="../images/dernier3.jpeg" alt="Potière" class="mini-img" />
+            <div>
+              <p class="text-success fw-semibold small mb-1">
+                Investir Au Bénin | L’équipe REVIA AFRIQUE sera présente en Tunisie 
+              </p>
+              <p class="text-muted small">
+                Le 06 mai 2025 à Tunis, dans le cadre du Workshop 2 de la conférence internationale FITA 2025  
+                se tiendra une session dédiée au thème : « Les opportunités d'investissements au Bénin »
+              </p>
+            </div>
+          </div>
+
+          <div class="mini-card fade-in">
+            <img src="../images/dernier4.jpeg" alt="Artiste" class="mini-img" />
+            <div>
+              <p class="text-success fw-semibold small mb-1">
+                CAF2025
+              </p>
+              <p class="text-muted small">
+                L’ Agence des Systèmes d'Information et du Numérique (ASIN) - Bénin, le Centre National d’Investigations Numériques et
+                 le Club DSI Bénin donnent rendez-vous aux acteurs du numérique et du secteur financier les 24 et 25 juin !
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bouton Voir tout -->
+      <div class="text-center">
+        <a href="#" class="btn-see-more">Voir tout</a>
+      </div>
+    </section>
+    
+    <!-- Session Vision et Engagement -->
+    <section class="vision-section container-fluid pb-5 px-5">
+      <h3 class="text-start fw-bold mb-5">L'acteur du mois</h3>
+      <div class="row align-items-center justify-content-center">
+        <!-- Image -->
+        <div class="col-md-6 text-center mb-4 image_vision mb-md-0 me-md-5">
+          <img src="../images/acteurmois.jpg" alt="Portrait" class="vision-img img-fluid " />
+        </div>
+
+
+        <!-- Texte -->
+        <div class="col-md-6">
+          <p class="justified lh-lg">
+           <strong> Angélique Kidjo</strong>, née le 14 juillet 1960 à Ouidah au Dahomey, actuel Bénin, vivant entre 
+            New York aux États-Unis et Paris en France, est une autrice compositrice et chanteuse béninoise. 
+            Lauréate entre autres de cinq Grammy Awards, du Polar Music Prize 2023, du Danish Music Award 
+            (remporté face à Mariah Carey en 1995), du Crystal Award 2015, du Ambassador of Conscience Award 
+            2016, de cinq Doctorat Honoris Causa dans les plus prestigieuses universités d'Europe et d'Amérique, 
+            ainsi que des dizaines d'autres distinctions à travers le monde. Régulièrement classée parmi les personnalités 
+            les plus influentes du monde, elle est connue pour la diversité de ses influences musicales, son engagement civique 
+            et humanitaire comme ambassadrice internationale de l'UNICEF. <br> <br>
+            
+           <i>Selon le New York Times, « elle est probablement la vocaliste internationale la plus respectée d’Afrique.</i> 
+
+          </p>
+        </div>
+      </div>
+    </section>
+
+      <!--Section Ambassadeur -->
+  
+
+    <section class="container-fluid py-5">
+      <div class="row justify-content-center">
+        <div class="col-md-10 grnadefiv">
+               <!-- Cercles décoratifs -->
+    <div class="rounded-block top-left-circle "></div>
+    <div class="rounded-block bottom-right-circle"></div>
+          <h5 class="fw-bold text-start mb-2 ambatitre">
+            Les acteurs de l’impact de<br />
+            <span class="text-uppercase">Fierement Beninois</span>
+          </h5>
+          <div
+            class="carousel slide"
+            id="carouselExampleIndicators"
+            data-ride="carousel"
+          >
+            <ol class="carousel-indicators">
+              <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+              <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+              <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+            </ol>
+            <div class="carousel-inner">
+              <!-- Slide 1 -->
+              <div class="carousel-item active">
+                <div class="card">
+                  <div class="profile-box">
+                    <img src="../images/amba1.jpeg" alt="Ambassadeur" class=" " style="width: 25rem; height: 25rem;"/>
+                    <div class="ambatexte">
+                      <p><strong>Nom :</strong> Parfaite Messenou</p>
+                      <p><strong>Pays :</strong> France</p>
+                      <p><strong>Profession :</strong> Entrepreneur</p>
+                      <p><strong>Ambassadeur Depuis :</strong> 2024</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="carousel-item">
+                <div class="card">
+                  <div class="profile-box">
+                    <img src="../images/amba2.jpeg" alt="Ambassadeur" style="width: 25rem; height: 25rem;"/>
+                    <div class="ambatexte">
+                      <p><strong>Nom :</strong> Jean luc LOKOSSOU</p>
+                      <p><strong>Pays :</strong> Bénin</p>
+                      <p><strong>Profession :</strong> Guide tourisique</p>
+                      <p><strong>Ambassadeur Depuis :</strong> 2014</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="carousel-item">
+                <div class="card">
+                  <div class="profile-box">
+                    <img src="../images/amba3.jpeg" alt="Ambassadeur" style="width: 25rem; height: 25rem;"/>
+                    <div class="ambatexte">
+                      <p><strong>Nom :</strong> Cyrille ABRA</p>
+                      <p><strong>Pays :</strong> Canada</p>
+                      <p><strong>Profession :</strong> Etudiant</p>
+                      <p><strong>Ambassadeur Depuis :</strong>2021</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Contrôles -->
+            <a
+              class="carousel-control-prev"
+              href="#carouselExampleIndicators"
+              role="button"
+              data-slide="prev"
+            >
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="sr-only">Précédent</span>
+            </a>
+            <a
+              class="carousel-control-next"
+              href="#carouselExampleIndicators"
+              role="button"
+              data-slide="next"
+            >
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="sr-only">Suivant</span>
+            </a>
+          </div>
+
+          <!-- Bouton CTA -->
+          <div class="ambabtn">
+            <a href="#" class="btn-ambassadeur">
+  <span class="text">Devenir Ambassadeur</span>
+  <span class="icon">
+    <i class="arrow">&#8594;</i>
+  </span>
+</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer px-5">
+      <div class="container-fluid">
+        <div class="row">
+
+          <div class="col-md-3 mb-4">
+            <h5>Fièrement Béninois</h5>
+            <p>
+              Nous sommes une équipe de passionnés déterminés à partager les
+              histoires qui façonnent notre nation et à créer un contenu de
+              qualité qui célèbre le Bénin.
+            </p>
+            <div class="social-icons">
+              <a href="https://www.linkedin.com/company/fierementbeninois/" target="_blank"><i class="bi bi-linkedin"></i></a>
+              <a href="https://www.tiktok.com/@fierementbeninois?_t=ZM-8w9PeXDwyFJ&_r=1" target="_blank"><i class="bi bi-tiktok"></i></a>
+              <a href="https://www.instagram.com/fierementbj/?igsh=ZGtkZDFrd3FhaTJj#" target="_blank"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-facebook" target="_blank"></i></a>
+            </div>
+            <div class="list-unstyled mt-4">
+              <li><a href="#">Mention légales</a></li>
+              <li><a href="#">Politique de confidentialité</a></li> 
+            </div>
+          </div>
+
+          <!-- Liens Rapides -->
+          <div class="col-md-3 mb-4">
+            <h5>Liens Rapides</h5>
+            <ul class="list-unstyled">
+              <li class="mb-3"><a href="#">Accueil</a></li>
+              <li class="mb-3"><a href="#">À propos</a></li>
+              <li class="mb-3"><a href="#">Actualités</a></li>
+              <li class="mb-3"><a href="#">Communauté</a></li>
+              <li class="mb-3"><a href="#">Benin Diaspora</a></li>
+              <li class="mb-3"><a href="#">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Catégories -->
+          <div class="col-md-3 mb-4">
+            <h5>Catégories</h5>
+            <ul class="list-unstyled">
+              <li class="mb-3"><a  href="#">Portraits</a></li>
+              <li class="mb-3"><a href="#">Initiatives</a></li>
+              <li class="mb-3"><a href="#">Innovation</a></li>
+              <li class="mb-3"><a href="#">Evénements</a></li>
+              <li class="mb-3"><a href="#">Communications</a></li>
+              <li class="mb-3"><a href="#">Collaborations</a></li>
+              <li class="mb-3"><a href="#">Culture</a></li>
+            </ul>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="col-md-3 mb-4">
+            <h5>Newsletter</h5>
+            <p>
+              Inscrivez-vous à notre newsletter pour recevoir nos dernières
+              actualités.
+            </p>
+            <form>
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Votre email"
+              />
+              <button class="btn mt-4">S’inscrire</button>
+            </form>
+          </div>
+        </div>
+
+        <hr />
+        <div class="text-center">
+          © 2025 Fièrement Béninois. Tous droits réservés.
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    />
+
+    <!--Scripts-->
+       <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+       <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+       <script src="../js/bootstrap.bundle.min.js"></script>
+
+
+      <script>
+          const fadeIns = document.querySelectorAll('.fade-in');
+
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                  entry.target.style.animationPlayState = 'running';
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.2 }
+          );
+
+          fadeIns.forEach(el => {
+            el.style.animationPlayState = 'paused';
+            observer.observe(el);
+          });
+
+
+
+    
+
+      const scrollContainer = document.getElementById("scrolling-nav");
+      const scrollLeftBtn = document.querySelector(".scroll-left");
+      const scrollRightBtn = document.querySelector(".scroll-right");
+
+      scrollLeftBtn.addEventListener("click", () => {
+        scrollContainer.scrollBy({ left: -200, behavior: "smooth" });
+      });
+
+      scrollRightBtn.addEventListener("click", () => {
+        scrollContainer.scrollBy({ left: 200, behavior: "smooth" });
+      });
+
+      const searchIcon = document.querySelector(".search-icon");
+      const searchInput = document.querySelector(".search-input");
+
+      searchIcon.addEventListener("click", (e) => {
+        e.stopPropagation();
+        searchInput.classList.toggle("show");
+        if (searchInput.classList.contains("show")) {
+          searchInput.focus();
+        }
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!searchInput.contains(e.target) && !searchIcon.contains(e.target)) {
+          searchInput.classList.remove("show");
+        }
+      });
+
+      scrollContainer.addEventListener("scroll", () => {
+        searchInput.classList.remove("show");
+      });
+
+      const langToggle = document.getElementById("lang-toggle");
+      langToggle.addEventListener("click", () => {
+        const flag = langToggle.querySelector("img");
+        const label = langToggle.querySelector("span");
+        if (label.textContent.trim() === "Fr") {
+          flag.src = "https://flagcdn.com/gb.svg";
+          flag.alt = "English";
+          label.textContent = "En";
+        } else {
+          flag.src = "https://flagcdn.com/fr.svg";
+          flag.alt = "Français";
+          label.textContent = "Fr";
+        }
+      });
+      </script>
+
+  </body>
+</html>
